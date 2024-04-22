@@ -1,1 +1,2 @@
-![logo](file:///C:/Documents/Tranquillity-main/images/logo.png)Welcome to the Tranquillity wiki!
+Welcome to the Tranquillity wiki!
+![](https://github.com/amxlia5/Tranquillity/blob/main/wiki_images/logo.png)
